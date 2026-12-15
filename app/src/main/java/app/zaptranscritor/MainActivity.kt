@@ -73,7 +73,7 @@ class MainActivity : ComponentActivity() {
                 pickFolder.launch(hint)
             }
         }
-        val btnStart = Button(this).apply { text = "Iniciar"; setOnClickListener { onStart() } }
+        val btnStart = Button(this).apply { text = "Iniciar"; setOnClickListener { onStartClicked() } }
         val btnStop = Button(this).apply {
             text = "Parar"
             setOnClickListener {
@@ -94,7 +94,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 
-    private fun onStart() {
+    private fun onStartClicked() {
         val key = etKey.text.toString().trim()
         val phone = etPhone.text.toString().replace(Regex("[^+0-9]"), "")
         when {
